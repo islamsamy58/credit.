@@ -1,0 +1,134 @@
+body {
+  @media screen and (max-width: 767px) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin: 0 200px;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 1100px;
+  max-width: 100%;
+  @media screen and (max-width: 767px) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .instapay {
+    margin-top: 10px;
+    width: 800px;
+    max-width: 100%;
+    height: 300px;
+    background-color: rgba(0, 0, 0, 0.134);
+    border-radius: 25px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+    background-position: center;
+    background-size: cover;
+    @media screen and (max-width: 767px) {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    h1{
+      font-size: 2rem;
+      color: black;
+    }
+  }
+  #bala {
+    width: 150px;
+    height: 45px;
+    border-radius: 10px;
+    border: 0;
+    font-weight: bold;
+    font-size: 1rem;
+  }
+  .bt {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+}
+#dep {
+  background-color: rgba(0, 128, 0, 0.707);
+  color: white;
+  width: 120px;
+  height: 45px;
+  border-radius: 10px;
+  border: 0;
+  font-weight: bold;
+  font-size: 1rem;
+  @media screen and (max-width: 767px) {
+    width: 90px;
+  }
+}
+#with {
+  background-color: rgba(255, 0, 0, 0.59);
+  color: white;
+  width: 120px;
+  height: 45px;
+  border-radius: 10px;
+  border: 0;
+  font-weight: bold;
+  font-size: 1rem;
+  @media screen and (max-width: 767px) {
+    width: 90px;
+  }
+}
+#show {
+  background-color: rgba(0, 0, 255, 0.56);
+  color: white;
+  width: 120px;
+  height: 45px;
+  border-radius: 10px;
+  border: 0;
+  font-weight: bold;
+  font-size: 1rem;
+  @media screen and (max-width: 767px) {
+    width: 90px;
+  }
+}
+#history {
+  background-color: rgba(0, 0, 255, 0.56);
+  color: white;
+  width: 120px;
+  height: 45px;
+  border-radius: 10px;
+  border: 0;
+  font-weight: bold;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  @media screen and (max-width: 767px) {
+    width: 70px;
+  }
+}
+input {
+  height: 30px;
+  margin-top: 15px;
+  text-align: center;
+  border-radius: 10px;
+  border: 0;
+  @media screen and (max-width: 767px) {
+    width: 100px;
+  }
+}
+table {
+  width: 800px;
+  max-width: 100%;
+  border-radius: 10px;
+  background-color: black;
+  color: white;
+  margin-top: -30px;
+}

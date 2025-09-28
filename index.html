@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="instapay">
+            <h1>balance</h1>
+            <button class="balance" id="bala"></button>
+            <button onclick="showbalance()" id="show">show balance</button>
+
+            <div class="bt">
+                <button onclick="deposit()" id="dep">deposit</button>
+                <input placeholder="enter amount" />
+                <button onclick="withdraw() " id="with">withdraw</button>
+                
+            </div>
+        </div>
+        <button onclick="showhistory() " id="history">history</button>
+        <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>before balance</th>
+                <th>amount</th>
+                <th>taype</th>
+                <th>after balance</th>
+            </tr>
+        </thead>
+        <tbody>
+        
+        </tbody>
+    </div>
+    
+    </table>
+
+
+
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
